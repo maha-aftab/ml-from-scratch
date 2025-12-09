@@ -1,0 +1,12 @@
+# Core scientific computing
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.4.0
+
+# Comparison with standard ML library
+scikit-learn>=1.0.0
+
+# PDF report generation
+reportlab>=3.6.0
+
